@@ -1,0 +1,45 @@
+/* Container for all jobs */
+.job-list {
+  display: flex;
+  flex-wrap: wrap;       /* allows multiple rows */
+  justify-content: center;
+  gap: 20px;             /* spacing between cards */
+  margin: 30px;
+}
+
+/* Individual job card */
+.job-card {
+  width: 300px;
+  padding: 20px;
+  background: #f9f9f9;
+  border-left: 6px solid #2196f3;   /* accent line */
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* Hover effect */
+.job-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}
+
+/* Job title (if you want to highlight technology or profile) */
+.job-card h3 {
+  margin-top: 0;
+  color: #0d47a1;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+/* Job details */
+.job-card p {
+  margin: 6px 0;
+  font-size: 14px;
+  color: #333;
+}
+
+/* Highlight labels */
+.job-card strong {
+  color: #555;
+}
